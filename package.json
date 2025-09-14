@@ -1,0 +1,24 @@
+{
+  "name": "lianliankan-retro-game",
+  "version": "1.0.0",
+  "description": "一个使用 Lucide 图标的复古风格连连看游戏",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8080 || python3 -m http.server 8080",
+    "dev": "npx live-server --port=8080 --open",
+    "install-deps": "pnpm install"
+  },
+  "dependencies": {
+    "lucide": "^0.441.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": ["game", "连连看", "retro", "lucide", "icons"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "pnpm": "^10.0.0"
+  },
+  "packageManager": "pnpm@10.0.0"
+}

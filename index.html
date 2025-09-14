@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>复古连连看 - Retro Matching Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script>
+        // 确保Lucide加载完成
+        window.addEventListener('load', function() {
+            console.log('Window loaded, Lucide available:', typeof lucide !== 'undefined');
+        });
+    </script>
+</head>
+<body>
+    <div class="game-container">
+        <!-- 游戏头部 -->
+        <header class="game-header">
+            <h1 class="game-title">🎮 复古连连看</h1>
+            <div class="game-stats">
+                <div class="stat-item">
+                    <span class="stat-label">时间:</span>
+                    <span id="timer" class="stat-value">00:00</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">得分:</span>
+                    <span id="score" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">剩余:</span>
+                    <span id="remaining" class="stat-value">36</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- 控制面板 -->
+        <div class="control-panel">
+            <div class="icon-selector">
+                <label for="icon-category">图标风格:</label>
+                <select id="icon-category" class="retro-select">
+                    <option value="animals">动物系列 🐾</option>
+                    <option value="food">美食系列 🍕</option>
+                    <option value="gaming">游戏系列 🎯</option>
+                    <option value="nature">自然系列 🌿</option>
+                    <option value="transportation">交通系列 🚗</option>
+                    <option value="emoji">表情系列 😊</option>
+                    <option value="sports">运动系列 ⚽</option>
+                    <option value="tools">工具系列 🔧</option>
+                </select>
+            </div>
+            <div class="game-controls">
+                <button id="new-game" class="retro-button">新游戏</button>
+                <button id="hint" class="retro-button">提示</button>
+                <button id="pause" class="retro-button">暂停</button>
+            </div>
+        </div>
+
+        <!-- 游戏区域 -->
+        <div class="game-area">
+            <div id="game-board" class="game-board">
+                <!-- 游戏卡片将在这里动态生成 -->
+            </div>
+        </div>
+
+        <!-- 游戏状态提示 -->
+        <div id="game-status" class="game-status hidden">
+            <div class="status-content">
+                <h2 id="status-title">游戏结束</h2>
+                <p id="status-message">恭喜完成!</p>
+                <button id="restart" class="retro-button">再来一局</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
